@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Product</title>
+</head>
+<body>
+  <h1>Create Product</h1>
+  <form method="POST" action="/products" enctype="multipart/form-data">
+    
+    <!-- Product Title -->
+    <label for="title">Enter Product Title</label><br>
+    <input type="text" id="title" name="title" required><br><br>
+    
+    <!-- Product Description -->
+    <label for="description">Product Description</label><br>
+    <textarea id="description" name="description" rows="4" cols="40" required></textarea><br><br>
+    
+    <!-- Product Price -->
+    <label for="price">Price</label><br>
+    <input type="number" id="price" name="price" step="0.01" required><br><br>
+    
+    <!-- Product Image Upload -->
+    <label for="image">Upload Product Image</label><br>
+    <input type="file" id="image" name="image" accept="image/*" required><br><br>
+    
+    <!-- Submit Button -->
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
